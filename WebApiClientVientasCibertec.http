@@ -1,0 +1,6 @@
+@WebApiClientVientasCibertec_HostAddress = http://localhost:5201
+
+GET {{WebApiClientVientasCibertec_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
